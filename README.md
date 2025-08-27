@@ -30,12 +30,16 @@ npm run deploy:sepolia
 ## Verify (Etherscan)
 Wait ~30 seconds for indexing, then:
 ```bash
-npm run verify:sepolia <DEPLOYED_ADDRESS>
+npx hardhat verify --network sepolia <DEPLOYED_ADDRESS>
 ```
 
 ## Check Balance (helper script)
 ```bash
-npm run balance:sepolia <CONTRACT_ADDRESS>
+npx hardhat balance --address <CONTRACT_ADDRESS> --network sepolia
 ```
+
+## The verified source code can be found at
+
+https://sepolia.etherscan.io/address/0x03d6BE1e19ba45Bfc3D6098BaFC0FDE224da32e5#code
 
 > ⚠️ **Security note:** This is a simple demo (owner-only withdrawals). Use a fresh test key and never commit `.env`.
