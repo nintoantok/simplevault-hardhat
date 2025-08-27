@@ -1,0 +1,19 @@
+{
+  "name": "simplevault-hardhat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hardhat project: deploy a simple ETH vault to Sepolia, then verify.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "clean": "hardhat clean",
+    "test": "hardhat test",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "verify:sepolia": "hardhat verify --network sepolia",
+    "balance:sepolia": "hardhat run scripts/balance.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.16"
+  }
+}
